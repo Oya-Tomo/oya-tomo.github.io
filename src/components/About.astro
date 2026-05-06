@@ -1,0 +1,80 @@
+<section id="about">
+  <h2 class="section-title">About</h2>
+  <div class="about-grid">
+    <div class="about-item">
+      <span class="label">Name</span>
+      <span class="value">小山田智典（Oyamada Tomonori）</span>
+    </div>
+    <div class="about-item">
+      <span class="label">School</span>
+      <span class="value">一関工業高等専門学校<br />システム創造工学専攻 情報コース</span>
+    </div>
+    <div class="about-item">
+      <span class="label">Lab</span>
+      <span class="value">
+        村上研究室（情報）
+        <a href="https://nitic-j-murakami-lab.github.io/" target="_blank" rel="noopener" class="ext-link" aria-label="外部リンク">
+          <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+        </a>
+      </span>
+    </div>
+    <div class="about-item">
+      <span class="label">Research</span>
+      <span class="value">強化学習、4脚ロボット、VLA</span>
+    </div>
+    <div class="about-item">
+      <span class="label">Hobbies</span>
+      <span class="value">バドミントン、ココアを飲む、Vim-jpラジオ視聴</span>
+    </div>
+  </div>
+</section>
+
+<style is:global>
+.about-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 20px;
+}
+
+.about-item {
+  padding: 16px 20px;
+  background: var(--surface);
+  border-radius: 8px;
+  border: 1px solid var(--border);
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.label {
+  font-size: 0.8rem;
+  color: var(--accent);
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  font-weight: 600;
+}
+
+.value {
+  font-size: 0.95rem;
+  font-weight: 500;
+  line-height: 1.6;
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.ext-link {
+  color: var(--text-muted);
+  transition: color 0.2s;
+}
+
+.ext-link:hover {
+  color: var(--accent);
+}
+
+@media (max-width: 640px) {
+  .about-grid {
+    grid-template-columns: 1fr;
+  }
+}
+</style>

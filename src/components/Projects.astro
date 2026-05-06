@@ -1,0 +1,103 @@
+---
+const projects = [
+  {
+    title: 'AlphaZero from Scratch',
+    description: 'PyTorch でゼロから AlphaZero を実装した Othello AI。ニューラルネットワーク評価と木々探索を組み合わせて、自己対戦による強化学習でプレイします。',
+    tags: ['Python', 'PyTorch', 'AlphaZero', '強化学習'],
+    link: 'https://zenn.dev/oyatomo/articles/f2a9d23be3a1e4',
+  },
+  {
+    title: '自作キーボード (Wavier Keys)',
+    description: 'RP2040 を使った自作キーボードのファームウェアとハードウェア設計。Rust で書かれたファームウェアと KiCAD で作成した回路図を含みます。',
+    tags: ['Rust', 'RP2040', 'KiCAD', 'Embedded'],
+    link: 'https://github.com/Oya-Tomo/wavier-keys',
+  },
+  {
+    title: 'Standard Control Library for Pico',
+    description: 'Raspberry Pi Pico 用の制御ライブラリ。ロータリーエンコーダやモータードライバーのドライバ、PID コントローラを提供します。',
+    tags: ['C++', 'Pico SDK', 'Embedded', 'CMake'],
+    link: 'https://github.com/Oya-Tomo/sclp',
+  },
+  {
+    title: '寮内シャワー室管理システム',
+    description: 'Power Apps で構築した寮のシャワー室予約・管理システム。予約管理、利用頻度に応じた掃除当番割り当て、自動通知を備えます。',
+    tags: ['Power Apps', 'Power Automate', 'SharePoint', 'Low-Code'],
+    link: 'https://zenn.dev/oyatomo/articles/833b3451d553b5',
+  },
+];
+---
+
+<section id="projects">
+  <h2 class="section-title">Projects</h2>
+  <div class="project-grid">
+    {projects.map(project => (
+      <a href={project.link} class="project-card" target="_blank" rel="noopener">
+        <h3 class="project-title">{project.title}</h3>
+        <p class="project-desc">{project.description}</p>
+        <div class="project-tags">
+          {project.tags.map(tag => (
+            <span class="tag">{tag}</span>
+          ))}
+        </div>
+      </a>
+    ))}
+  </div>
+</section>
+
+<style>
+.project-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 24px;
+}
+
+.project-card {
+  padding: 28px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  transition: all 0.2s;
+}
+
+.project-card:hover {
+  border-color: var(--accent);
+  transform: translateY(-4px);
+}
+
+.project-title {
+  font-size: 1.15rem;
+  font-weight: 600;
+  color: var(--text);
+}
+
+.project-desc {
+  color: var(--text-muted);
+  font-size: 0.9rem;
+  line-height: 1.6;
+}
+
+.project-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: auto;
+  padding-top: 12px;
+}
+
+.tag {
+  padding: 4px 10px;
+  background: var(--bg);
+  border-radius: 999px;
+  font-size: 0.75rem;
+  color: var(--accent);
+}
+
+@media (max-width: 640px) {
+  .project-grid {
+    grid-template-columns: 1fr;
+  }
+}
+</style>

@@ -1,0 +1,68 @@
+---
+import SocialIcons from './SocialIcons.jsx';
+---
+
+<section class="hero">
+  <div class="hero-content">
+    <p class="greeting">Hello, I'm</p>
+    <h1 class="name">Oya-Tomo</h1>
+    <div class="keywords">
+      {['Reinforcement Learning', 'Quadruped Robots', 'VLA', 'Physical AI', 'NITIC', 'Ichinoseki'].map(k => (
+        <span class="keyword">#{k}</span>
+      ))}
+    </div>
+   <SocialIcons client:load />
+  </div>
+</section>
+
+<style>
+.hero {
+  min-height: auto;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  max-width: 100%;
+  padding: 140px 24px 80px;
+}
+
+.hero-content {
+  text-align: center;
+}
+
+.greeting {
+  color: var(--accent);
+  font-size: 1.1rem;
+  font-weight: 500;
+  margin-bottom: 8px;
+}
+
+.name {
+  font-size: clamp(2.5rem, 6vw, 4rem);
+  font-weight: 800;
+  line-height: 1.1;
+  margin-bottom: 16px;
+}
+
+.keywords {
+  display: flex;
+  gap: 8px;
+  justify-content: center;
+  flex-wrap: wrap;
+  margin-bottom: 24px;
+}
+
+.keyword {
+  padding: 4px 12px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  font-size: 0.85rem;
+  color: var(--accent);
+}
+
+@media (max-width: 640px) {
+  .hero {
+    padding: 120px 16px 60px;
+  }
+}
+</style>

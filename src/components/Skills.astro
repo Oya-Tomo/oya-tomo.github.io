@@ -1,0 +1,87 @@
+<section id="skills">
+  <h2 class="section-title">Skills</h2>
+  <div class="skill-categories">
+    <div class="category">
+      <h3 class="category-title">Languages</h3>
+      <div class="skill-tags">
+        {['Python', 'TypeScript', 'Dart', 'Rust', 'C++', 'PostgreSQL'].map(skill => (
+          <span class="tag">{skill}</span>
+        ))}
+      </div>
+    </div>
+    <div class="category">
+      <h3 class="category-title">Frameworks</h3>
+      <div class="skill-tags">
+        {['PyTorch', 'FastAPI', 'Flutter', 'React', 'Astro'].map(skill => (
+          <span class="tag">{skill}</span>
+        ))}
+      </div>
+    </div>
+    <div class="category">
+      <h3 class="category-title">Tools</h3>
+      <div class="skill-tags">
+        {['Docker', 'Ubuntu', 'Git', 'GitHub', 'Claude Code', 'Wezterm'].map(skill => (
+          <span class="tag">{skill}</span>
+        ))}
+      </div>
+    </div>
+    <div class="category">
+      <h3 class="category-title">Hardware</h3>
+      <div class="skill-tags">
+        {['Raspberry Pi', 'Raspberry Pi Pico', 'STM32', 'Unitree Go2'].map(skill => (
+          <span class="tag">{skill}</span>
+        ))}
+      </div>
+    </div>
+    <div class="category">
+      <h3 class="category-title">SaaS/PaaS</h3>
+      <div class="skill-tags">
+        {['Power Automate', 'Power Apps', 'SharePoint'].map(skill => (
+          <span class="tag">{skill}</span>
+        ))}
+      </div>
+    </div>
+  </div>
+</section>
+
+<style is:global>
+.skill-categories {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 32px;
+}
+
+.category-title {
+  font-size: 1.1rem;
+  font-weight: 600;
+  margin-bottom: 16px;
+  color: var(--accent);
+}
+
+.skill-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.tag {
+  padding: 6px 14px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  font-size: 0.85rem;
+  color: var(--text-muted);
+  transition: all 0.2s;
+}
+
+.tag:hover {
+  border-color: var(--accent);
+  color: var(--text);
+}
+
+@media (max-width: 640px) {
+  .skill-categories {
+    grid-template-columns: 1fr;
+  }
+}
+</style>
